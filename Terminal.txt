@@ -179,7 +179,7 @@ THIS IS FOR PRODUCTION IMAGE CREATION USING AI PROMPT
 
 THIS IS FOR WALKTHROUGH OF THE PROJECT
 
-- Create a user stories in the given text make it sort from easiest to hardest from the start of the development until the end make it even
+- Create a user stories and give me a walkthrough in the system make it sort from easiest to hardest from the start of the development until the end make it even
 a dumb person can understand and add where the users click it make it (User Stories, Task To Do, Acceptance Criteria)
 
 "
